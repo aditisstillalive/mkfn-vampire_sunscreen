@@ -8,8 +8,9 @@ const LIMIT = 199;
 
 // The pitch: midnight prey is alert, noon prey is unguarded, so sunscreen is hunting gear.
 // Revision 2: name the vampire outright (criterion 1) and give the reason to buy before the twist.
+// Review: merged into one sentence so it reads in a single breath.
 const LINE =
-  "Midnight prey is alert, Count; noon prey is full, drowsy and slow. Nightshade SPF 1000 vampire sunscreen turns their lunch rush into your lunch rush.";
+  "Midnight prey is alert, Count, but noon prey is full, drowsy and slow, so Nightshade SPF 1000 vampire sunscreen turns their lunch rush into your lunch rush.";
 
 function gate(text: string): string {
   const t = text.trim();
